@@ -1,0 +1,11 @@
+C:\Users\user\source\repos\DateTimeWinForm\obj\Debug\DateTimeWinForm.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\DateTimeWinForm\obj\Debug\DateTimeWinForm.Form1.resources
+C:\Users\user\source\repos\DateTimeWinForm\obj\Debug\DateTimeWinForm.Properties.Resources.resources
+C:\Users\user\source\repos\DateTimeWinForm\obj\Debug\DateTimeWinForm.csproj.GenerateResource.cache
+C:\Users\user\source\repos\DateTimeWinForm\obj\Debug\DateTimeWinForm.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\DateTimeWinForm\bin\Debug\DateTimeWinForm.exe.config
+C:\Users\user\source\repos\DateTimeWinForm\bin\Debug\DateTimeWinForm.exe
+C:\Users\user\source\repos\DateTimeWinForm\bin\Debug\DateTimeWinForm.pdb
+C:\Users\user\source\repos\DateTimeWinForm\obj\Debug\DateTimeWinForm.exe
+C:\Users\user\source\repos\DateTimeWinForm\obj\Debug\DateTimeWinForm.pdb
+C:\Users\user\source\repos\DateTimeWinForm\obj\Debug\DateTimeWinForm.exe.config
